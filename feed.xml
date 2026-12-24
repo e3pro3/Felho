@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Erdély RSS Generator</generator>
     <language>hu</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:50:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:57:57 +0000</lastBuildDate>
     <item>
       <title>[Szabadság] FOTÓRIPORT - Újabb karácsonyi segélyakciót szervezett a Gondviselés Segélyszervezet</title>
       <link>https://szabadsag.ro/article/fotoriport-ujabb-karacsonyi-segelyakciot-szervezett-gondviseles-segelyszervezet</link>
@@ -5111,6 +5111,24 @@ The post Nagyvonalakban tarthatóak a jövő évi költségvetés sarokszámai a
       <enclosure url="https://egyketto.ro/img/nn_roman_korvett_hadihajo.webp" length="0" type="image/webp"/>
       <pubDate>Thu, 24 Dec 2026 18:21:07 +0000</pubDate>
       <source url="https://kronika.ro/kulfold/romania-tobb-szazmillio-euroert-meg-egy-torok-hadihajot-es-dronelharito-rendszereket-vasarol-a-tengeri-fenyegetes-miatt">Krónika</source>
+    </item>
+    <item>
+      <title>[Székelyhon] Székelyföldi kézirat őrzi a töltött káposzta legrégebbi receptjét</title>
+      <link>https://szekelyhon.ro/aktualis/szekelyfoldi-kezirat-orzi-a-toltott-kaposzta-legregebbi-receptjet</link>
+      <description>&lt;p&gt;&lt;img src="https://egyketto.ro/img/nn_or_toltelekeskaposzta-ebe-2.webp" alt="Székelyföldi kézirat őrzi a töltött káposzta legrégebbi receptjét" /&gt;&lt;/p&gt;
+&lt;p&gt;Közel négyszáz esztendeje még sáfránnyal fűszerezték, s a töltelékbe rizs ugyan nem, főtt tojás viszont került. A töltött káposzta legkorábbi ismert magyar nyelvű receptje egy székelyföldi kötődésű kéziratban maradt fenn.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Forrás:&lt;/strong&gt; Székelyhon&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://szekelyhon.ro/aktualis/szekelyfoldi-kezirat-orzi-a-toltott-kaposzta-legregebbi-receptjet"&gt;Eredeti cikk&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://egyketto.ro/img/nn_or_toltelekeskaposzta-ebe-2.webp" alt="Székelyföldi kézirat őrzi a töltött káposzta legrégebbi receptjét" /&gt;&lt;/p&gt;
+&lt;p&gt;Közel négyszáz esztendeje még sáfránnyal fűszerezték, s a töltelékbe rizs ugyan nem, főtt tojás viszont került. A töltött káposzta legkorábbi ismert magyar nyelvű receptje egy székelyföldi kötődésű kéziratban maradt fenn.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Forrás:&lt;/strong&gt; Székelyhon&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://szekelyhon.ro/aktualis/szekelyfoldi-kezirat-orzi-a-toltott-kaposzta-legregebbi-receptjet"&gt;Eredeti cikk&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">xFlFhiRxBplDmRntbHjU</guid>
+      <enclosure url="https://egyketto.ro/img/nn_or_toltelekeskaposzta-ebe-2.webp" length="0" type="image/webp"/>
+      <pubDate>Thu, 24 Dec 2026 19:43:00 +0000</pubDate>
+      <source url="https://szekelyhon.ro/aktualis/szekelyfoldi-kezirat-orzi-a-toltott-kaposzta-legregebbi-receptjet">Székelyhon</source>
     </item>
   </channel>
 </rss>
